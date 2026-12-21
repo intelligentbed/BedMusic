@@ -1,4 +1,4 @@
 displayName = Bed&#39;s Music Mod
 author = IntelligentBed
-version = 0.1
+version = 1.0
 side = Client

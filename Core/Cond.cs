@@ -82,6 +82,9 @@ namespace BedMusic.Core
         public static bool Caverns(Player player) => player.ZoneRockLayerHeight;
         public static bool Underworld(Player player) => player.ZoneUnderworldHeight;
 
+        public static bool BelowSurface(Player player) => player.ZoneDirtLayerHeight || player.ZoneRockLayerHeight;
+        public static bool Aether(Player player) => player.ZoneShimmer;
+
         public static bool Forest(Player player) => player.ZoneForest;
         public static bool Desert(Player player) => player.ZoneDesert;
         public static bool Snow(Player player) => player.ZoneSnow;

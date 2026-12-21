@@ -8,7 +8,6 @@ namespace BedMusic.Core
 	{
 		Off,
 		Bed,
-		JohnDoe
 	}
 
 	public class MusicConfig : ModConfig

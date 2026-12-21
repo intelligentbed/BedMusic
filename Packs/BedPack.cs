@@ -17,18 +17,29 @@ namespace BedMusic.Packs
             Add("Chroma - Dark Sheep", Cond.Boss(NPCID.HallowBoss), SceneEffectPriority.BossHigh);
             Add("Clock Tower (Battle) - Hyunmin Cho", Cond.ModBoss("CalamityMod", "DesertScourgeHead"), SceneEffectPriority.BossHigh);
             Add("Bcrux - Noah", Cond.ModBoss("CalamityMod", "AstrumDeusHead"), SceneEffectPriority.BossHigh);
+            Add("Blissade Egregori - Keiichi Okabe", Cond.ModBoss("CalamityMod", "PlaguebringerGoliath"), SceneEffectPriority.BossHigh);
+            Add("Disruption of order - Noah", Cond.Boss(NPCID.MoonLordCore), SceneEffectPriority.BossHigh);
             Add("Gods Bound by Rules - NieR Replicant ver.1.22", Cond.ModBoss("FargowiltasSouls", "CursedCoffin"), SceneEffectPriority.BossHigh);
             Add("The Gift (From \"Call of Duty_ Black Ops 3 - Revelations\")", Cond.ModBoss("CalamityMod", "Polterghast"), SceneEffectPriority.BossHigh);
             Add("Possessed by Disease (NieRAutomata Original Soundtrack)", Cond.ModBoss("FargowiltasSouls", "TrojanSquirrel"), SceneEffectPriority.BossHigh);
             Add("White Night - ko.yo", Cond.LanternNight, SceneEffectPriority.Event);
+            Add("NieR Replicant ver.1.22 - Devola _ Popola Song of the Ancients", Cond.Aether, SceneEffectPriority.BiomeHigh);
             Add("Deep Blue — Echoes of the Azure", Cond.Ocean, SceneEffectPriority.BiomeHigh);
             Add("The Wretched Automatons Quiet Ver. - NieR Replicant ver.1.22 (OST)", Cond.Dungeon, SceneEffectPriority.BiomeHigh);
             Add("Hollow Knight OST - Fungal Wastes", Cond.Mushroom, SceneEffectPriority.BiomeHigh);
+            Add("The Fire Is Gone", Cond.Underworld, SceneEffectPriority.BiomeHigh);
+            Add("Faltering Prayer - Dawn Breeze (NieRAutomata Original Soundtrack)", Cond.All(Cond.Corruption, Cond.Surface), SceneEffectPriority.BiomeHigh);
+            Add("Hollow Knight OST - Deepnest", Cond.All(Cond.Corruption, Cond.BelowSurface), SceneEffectPriority.BiomeHigh);
+            Add("The Book of Lies and the Universe", Cond.All(Cond.Crimson, Cond.Surface), SceneEffectPriority.BiomeHigh);
+            Add("Premonition of Massacre", Cond.All(Cond.Crimson, Cond.BelowSurface), SceneEffectPriority.BiomeHigh);
+            Add("Moss Grotto ‐ Hollow Knight Silksong OST", Cond.All(Cond.Jungle, Cond.Surface), SceneEffectPriority.BiomeHigh);
+            Add("Forest Kingdom (NieRAutomata Original Soundtrack)", Cond.All(Cond.Jungle, Cond.BelowSurface), SceneEffectPriority.BiomeHigh);
             Add("Silksong OST - Underworks", Cond.UndergroundDesert, SceneEffectPriority.BiomeHigh);
-            // Must stay before the snow rule: equal priority, first added wins.
+            Add("Reflectioni - Noah", Cond.All(Cond.Hallow, Cond.Surface), SceneEffectPriority.BiomeHigh);
             Add("Writ in Water", Cond.IceCaves, SceneEffectPriority.BiomeHigh);
             Add("Phyrnna - A Joyful Snowfall", Cond.Snow, SceneEffectPriority.BiomeHigh);
             Add("Yonah Pluck Ver. - NieR Replicant ver.1.22 (OST)", Cond.Town);
+            Add("NieR Replicant ver.1.22 OST - The Lost Forest", Cond.Forest);
         }
     }
 }
