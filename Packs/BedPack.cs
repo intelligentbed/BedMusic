@@ -20,11 +20,11 @@ namespace BedMusic.Packs
             Add("Blissade Egregori - Keiichi Okabe", Cond.ModBoss("CalamityMod", "PlaguebringerGoliath"), SceneEffectPriority.BossHigh);
             Add("Disruption of order - Noah", Cond.Boss(NPCID.MoonLordCore), SceneEffectPriority.BossHigh);
             Add("Gods Bound by Rules - NieR Replicant ver.1.22", Cond.ModBoss("FargowiltasSouls", "CursedCoffin"), SceneEffectPriority.BossHigh);
-            Add("The Gift (From \"Call of Duty_ Black Ops 3 - Revelations\")", Cond.ModBoss("CalamityMod", "Polterghast"), SceneEffectPriority.BossHigh);
+            Add("The Gift (From Call of Duty_ Black Ops 3 - Revelations)", Cond.ModBoss("CalamityMod", "Polterghast"), SceneEffectPriority.BossHigh);
             Add("Possessed by Disease (NieRAutomata Original Soundtrack)", Cond.ModBoss("FargowiltasSouls", "TrojanSquirrel"), SceneEffectPriority.BossHigh);
             Add("White Night - ko.yo", Cond.LanternNight, SceneEffectPriority.Event);
-            Add("NieR Replicant ver.1.22 - Devola _ Popola Song of the Ancients", Cond.Aether, SceneEffectPriority.BiomeHigh);
-            Add("Deep Blue — Echoes of the Azure", Cond.Ocean, SceneEffectPriority.BiomeHigh);
+            Add("NieR Replicant ver.1.22 - Devola _ Popola Song of the Ancients", Cond.Aether, SceneEffectPriority.Environment);
+            Add("Dearly Beloved (KINGDOM HEARTS II Version)", Cond.Ocean, SceneEffectPriority.BiomeHigh);
             Add("The Wretched Automatons Quiet Ver. - NieR Replicant ver.1.22 (OST)", Cond.Dungeon, SceneEffectPriority.BiomeHigh);
             Add("Hollow Knight OST - Fungal Wastes", Cond.Mushroom, SceneEffectPriority.BiomeHigh);
             Add("The Fire Is Gone", Cond.Underworld, SceneEffectPriority.BiomeHigh);
@@ -35,6 +35,7 @@ namespace BedMusic.Packs
             Add("Moss Grotto ‐ Hollow Knight Silksong OST", Cond.All(Cond.Jungle, Cond.Surface), SceneEffectPriority.BiomeHigh);
             Add("Forest Kingdom (NieRAutomata Original Soundtrack)", Cond.All(Cond.Jungle, Cond.BelowSurface), SceneEffectPriority.BiomeHigh);
             Add("Silksong OST - Underworks", Cond.UndergroundDesert, SceneEffectPriority.BiomeHigh);
+            Add("The Sunlands", Cond.Desert, SceneEffectPriority.BiomeHigh);
             Add("Reflectioni - Noah", Cond.All(Cond.Hallow, Cond.Surface), SceneEffectPriority.BiomeHigh);
             Add("Writ in Water", Cond.IceCaves, SceneEffectPriority.BiomeHigh);
             Add("Phyrnna - A Joyful Snowfall", Cond.Snow, SceneEffectPriority.BiomeHigh);
