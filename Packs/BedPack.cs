@@ -39,7 +39,7 @@ namespace BedMusic.Packs
             Add("Reflectioni - Noah", Cond.All(Cond.Hallow, Cond.Surface), SceneEffectPriority.BiomeHigh);
             Add("Writ in Water", Cond.IceCaves, SceneEffectPriority.BiomeHigh);
             Add("Phyrnna - A Joyful Snowfall", Cond.Snow, SceneEffectPriority.BiomeHigh);
-            Add("Yonah Pluck Ver. - NieR Replicant ver.1.22 (OST)", Cond.Town);
+            Add("Yonah Pluck Ver. - NieR Replicant ver.1.22 (OST)", Cond.Town, SceneEffectPriority.Event);
             Add("NieR Replicant ver.1.22 OST - The Lost Forest", Cond.Forest);
         }
     }
