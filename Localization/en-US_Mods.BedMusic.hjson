@@ -1,0 +1,9 @@
+Configs: {
+	MusicConfig: {
+		DisplayName: Music
+		Pack: {
+			Label: Music pack
+			Tooltip: Which music pack replaces the vanilla tracks. Off is vanilla music 
+		}
+	}
+}

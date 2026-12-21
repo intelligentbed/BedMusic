@@ -1,0 +1,34 @@
+using BedMusic.Core;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace BedMusic.Packs
+{
+    public class BedPack : MusicPack
+    {
+        protected override void AddRules()
+        {
+            Add("Windy - Noah", Cond.Boss(NPCID.KingSlime), SceneEffectPriority.BossHigh);
+            Add("Battle Theme - Keiichi Okabe", Cond.Boss(NPCID.EyeofCthulhu), SceneEffectPriority.BossHigh);
+            Add("Phyrnna - Return of the Snow Queen", Cond.Boss(NPCID.Deerclops), SceneEffectPriority.BossHigh);
+            Add("Piercing Lazer - Simple Sight (Castle Crashers Necromancer Theme)", Cond.Boss(NPCID.WallofFlesh), SceneEffectPriority.BossHigh);
+            Add("Guilty Gear 2 Overture - The Man (That Man theme)", Cond.Boss(NPCID.Retinazer, NPCID.Spazmatism), SceneEffectPriority.BossHigh);
+            Add("Providence - seibin", Cond.Boss(NPCID.SkeletronPrime), SceneEffectPriority.BossHigh);
+            Add("Chroma - Dark Sheep", Cond.Boss(NPCID.HallowBoss), SceneEffectPriority.BossHigh);
+            Add("Clock Tower (Battle) - Hyunmin Cho", Cond.ModBoss("CalamityMod", "DesertScourgeHead"), SceneEffectPriority.BossHigh);
+            Add("Bcrux - Noah", Cond.ModBoss("CalamityMod", "AstrumDeusHead"), SceneEffectPriority.BossHigh);
+            Add("Gods Bound by Rules - NieR Replicant ver.1.22", Cond.ModBoss("FargowiltasSouls", "CursedCoffin"), SceneEffectPriority.BossHigh);
+            Add("The Gift (From \"Call of Duty_ Black Ops 3 - Revelations\")", Cond.ModBoss("CalamityMod", "Polterghast"), SceneEffectPriority.BossHigh);
+            Add("Possessed by Disease (NieRAutomata Original Soundtrack)", Cond.ModBoss("FargowiltasSouls", "TrojanSquirrel"), SceneEffectPriority.BossHigh);
+            Add("White Night - ko.yo", Cond.LanternNight, SceneEffectPriority.Event);
+            Add("Deep Blue — Echoes of the Azure", Cond.Ocean, SceneEffectPriority.BiomeHigh);
+            Add("The Wretched Automatons Quiet Ver. - NieR Replicant ver.1.22 (OST)", Cond.Dungeon, SceneEffectPriority.BiomeHigh);
+            Add("Hollow Knight OST - Fungal Wastes", Cond.Mushroom, SceneEffectPriority.BiomeHigh);
+            Add("Silksong OST - Underworks", Cond.UndergroundDesert, SceneEffectPriority.BiomeHigh);
+            // Must stay before the snow rule: equal priority, first added wins.
+            Add("Writ in Water", Cond.IceCaves, SceneEffectPriority.BiomeHigh);
+            Add("Phyrnna - A Joyful Snowfall", Cond.Snow, SceneEffectPriority.BiomeHigh);
+            Add("Yonah Pluck Ver. - NieR Replicant ver.1.22 (OST)", Cond.Town);
+        }
+    }
+}
