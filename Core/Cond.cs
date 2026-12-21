@@ -8,7 +8,7 @@ namespace BedMusic.Core
     public static class Cond
     {
         public static float BossRange => 5000f;
-        public static float TownNpcCount => 8f;
+        public static float TownNpcCount => 3f;
 
         static bool AnyNear(Player player, int[] types)
         {
