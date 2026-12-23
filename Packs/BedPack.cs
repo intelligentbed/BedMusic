@@ -1,4 +1,5 @@
 using BedMusic.Core;
+using Humanizer;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -41,6 +42,13 @@ namespace BedMusic.Packs
             Add("Phyrnna - A Joyful Snowfall", Cond.Snow, SceneEffectPriority.BiomeHigh);
             Add("Yonah Pluck Ver. - NieR Replicant ver.1.22 (OST)", Cond.Town, SceneEffectPriority.Event);
             Add("NieR Replicant ver.1.22 OST - The Lost Forest", Cond.Forest);
+            Add("Beneath the Surface", Cond.Caverns, SceneEffectPriority.BiomeHigh);
+            Add("The Woodlands", Cond.Underground, SceneEffectPriority.BiomeHigh);
+            Add("Danzai No Honoo To Koibito - Tachi No Rondo", Cond.ModBoss("FargowiltasSouls", "DeviBoss"), SceneEffectPriority.BossHigh);
+            Add("SSH - Intersect Thunderbolt-Remix", Cond.ModBoss("FargowiltasSouls", "BanishedBaron"), SceneEffectPriority.BossHigh);
+            Add("Battle at Journey's End", Cond.ModBoss("FargowiltasSouls", "Lifelight"), SceneEffectPriority.BossHigh);
+            Add("Bloodstained Ritual of the Night OST - Attack of the Grotesque", Cond.Boss(NPCID.BrainofCthulhu), SceneEffectPriority.BossHigh);
+
         }
     }
 }

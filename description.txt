@@ -7,6 +7,7 @@ All music belongs to its original artists, composers and publishers.
 
 King Slime: Windy - Noah
 Eye of Cthulhu: Battle Theme - Keiichi Okabe
+BoC: Attack of the Grotesque - ????
 Deerclops: Return of the Snow Queen - Phyrnna
 Wall of Flesh: Simple Sight (Necromancer theme) - Piercing Lazer
 The Twins: The Man (That Man theme) - Daisuke Ishiwatari
@@ -33,6 +34,9 @@ Surface Jungle: Moss Grotto - Christopher Larkin
 Underground Jungle: Forest Kingdom - Keiichi Okabe, MONACA
 Ice Caves: Writ in Water - Saya Yasaki
 Snow: A Joyful Snowfall - Phyrnna
+Underground: The Woodlands - Octopath Traveler
+The Caverns: Beneath the Surface - Octopath Traveler
+
 
 CALAMITY MOD
 Desert Scourge: Clock Tower (Battle) - Hyunmin Cho
@@ -43,3 +47,6 @@ Polterghast: The Gift (Call of Duty: Black Ops III) - Treyarch
 FARGO'S SOULS MOD
 Cursed Coffin: Gods Bound by Rules - Keiichi Okabe, MONACA
 Trojan Squirrel: Possessed by Disease - Keiichi Okabe, MONACA
+Deviantt: Danzai No Honoo To Koibito-Tachi No Rondo - ICDD
+Barron: SSH - Intersect Thunderbolt-Remix - ??????
+Lifelight: Battle at Journey's End - Octopath Traveler
